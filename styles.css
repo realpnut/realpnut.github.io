@@ -125,7 +125,7 @@ nav a:hover {
 }
 
 h1 {
-  color: #000;
+  color: #b8d9e8;
   font-size: clamp(58px, 10vw, 136px);
   line-height: .88;
   letter-spacing: -.085em;
@@ -135,7 +135,7 @@ h1 {
 }
 
 h1 span {
-  color: #000;
+  color: #b8d9e8;
   display: block;
 }
 
