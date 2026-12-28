@@ -1,4 +1,7 @@
 
+<!-- Looking under the hood?
+Respect.
+— pnutsec -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -58,7 +61,7 @@
 
         <h1>
           Think
-          <span>Beyond.</span>
+          <span class="beyond-trigger">Beyond.</span>
         </h1>
 
         <p class="hero-description">
@@ -332,7 +335,6 @@
     <a href="https://github.com/realpnut" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
   </footer>
 
-
   <div class="easter-egg" id="easterEgg" role="status" aria-live="polite">
     <span class="easter-egg-label">SECRET FOUND // 001</span>
 
@@ -397,6 +399,7 @@
       });
     }
 
+    // STAY EASTER EGG
 
     const easterEgg = document.getElementById("easterEgg");
 
@@ -429,6 +432,30 @@
         typedKeys = "";
       }
     });
+
+    const beyondTrigger = document.querySelector(".beyond-trigger");
+
+    let beyondClicks = 0;
+    let beyondTimeout;
+
+    if (beyondTrigger) {
+      beyondTrigger.style.cursor = "pointer";
+
+      beyondTrigger.addEventListener("click", () => {
+        beyondClicks++;
+
+        clearTimeout(beyondTimeout);
+
+        if (beyondClicks >= 3) {
+          window.location.href = "/beyond/index.html";
+          return;
+        }
+
+        beyondTimeout = setTimeout(() => {
+          beyondClicks = 0;
+        }, 5000);
+      });
+    }
   </script>
 
 </body>
