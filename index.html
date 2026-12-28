@@ -1,16 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- say! tell me
-  where you been?
-  i've been scared of losing things
-  maybe you can set me free
-  that's not me
-  that's not me -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080a0c">
   <meta name="description" content="Peanut Security — cybersecurity, programming and extreme sports.">
+  <meta property="og:title" content="Peanut Security // pnutsec.tech">
+  <meta property="og:description" content="Cybersecurity, programming and the outdoors.">
+  <meta property="og:type" content="website">
+
   <title>Peanut Security // pnutsec.tech</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -22,21 +21,39 @@
 
 <body>
 
-  <header class="topbar">
-    <a class="brand" href="/">PEANUT <span>SECURITY</span></a>
+  <div class="page-progress" aria-hidden="true">
+    <div class="page-progress-bar"></div>
+  </div>
 
-    <nav>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Peanut Security home">
+      PEANUT <span>SECURITY</span>
+    </a>
+
+    <nav aria-label="Main navigation">
       <a href="/sat">sat</a>
       <a href="/portfolio">portfolio</a>
       <a href="https://github.com/realpnut" target="_blank" rel="noopener noreferrer">github</a>
       <a href="/pig">pig</a>
     </nav>
+
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>ONLINE</span>
+    </div>
   </header>
 
   <main>
 
-    <section class="hero">
-      <div class="hero-content">
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-topline">
+        <span>PNUTSEC SYSTEMS</span>
+        <span>INDEPENDENT / 2026</span>
+      </div>
+
+      <div class="hero-content reveal">
         <div class="eyebrow">Independent security research // Poland</div>
 
         <h1>
@@ -57,16 +74,28 @@
         </div>
       </div>
 
-      <div class="scroll-indicator">Scroll to explore ↓</div>
+      <div class="hero-bottom">
+        <div class="hero-coordinates">
+          <span>50° N</span>
+          <span>20° E</span>
+        </div>
+
+        <a href="#about" class="scroll-indicator">
+          <span>Scroll to explore</span>
+          <span class="scroll-line"></span>
+        </a>
+
+        <span class="hero-edition">PERSONAL PORTFOLIO / VOL. 001</span>
+      </div>
     </section>
 
-    <section class="section intro">
-      <div>
+    <section class="section intro" id="about">
+      <div class="section-title reveal">
         <div class="section-index">01 / ABOUT</div>
         <h2>About me.</h2>
       </div>
 
-      <div>
+      <div class="intro-content reveal">
         <p class="intro-copy">
           I'm <strong>realpnut</strong>, an independent security
           researcher interested in cybersecurity, software
@@ -86,8 +115,8 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-heading">
+    <section class="section interests" id="interests">
+      <div class="section-heading reveal">
         <div>
           <div class="section-index">02 / INTERESTS</div>
           <h2>What I'm into.</h2>
@@ -101,10 +130,10 @@
 
       <div class="work-grid">
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">01 — SECURITY</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Cybersecurity</h3>
             <p>
               Web security, penetration testing, bug bounty
@@ -113,12 +142,14 @@
             </p>
             <div class="tag">Security research</div>
           </div>
+
+          <span class="card-index">01</span>
         </article>
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">02 — DEVELOPMENT</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Programming</h3>
             <p>
               Writing code, building small tools and
@@ -127,12 +158,14 @@
             </p>
             <div class="tag">Code / Linux / Systems</div>
           </div>
+
+          <span class="card-index">02</span>
         </article>
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">03 — OUTDOORS</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Sports</h3>
             <p>
               Mountaineering, skiing, cross-country cycling
@@ -141,12 +174,14 @@
             </p>
             <div class="tag">Mountains / Ski / MTB</div>
           </div>
+
+          <span class="card-index">03</span>
         </article>
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">04 — SCIENCE</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Science & physics</h3>
             <p>
               Quantum physics, relativity, space and
@@ -155,12 +190,14 @@
             </p>
             <div class="tag">Physics / Space</div>
           </div>
+
+          <span class="card-index">04</span>
         </article>
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">05 — PROJECTS</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Personal projects</h3>
             <p>
               Websites, programming experiments, technical
@@ -169,12 +206,14 @@
             </p>
             <div class="tag">Building / Experimenting</div>
           </div>
+
+          <span class="card-index">05</span>
         </article>
 
-        <article class="work-card">
+        <article class="work-card reveal">
           <div class="number">06 — INTERESTS</div>
 
-          <div>
+          <div class="work-card-content">
             <h3>Technology</h3>
             <p>
               Computer hardware, networking, operating
@@ -183,20 +222,26 @@
             </p>
             <div class="tag">Hardware / Networking</div>
           </div>
+
+          <span class="card-index">06</span>
         </article>
 
       </div>
     </section>
 
     <section class="mountain-banner">
-      <div>
+      <div class="mountain-overlay"></div>
+
+      <div class="mountain-content reveal">
         <div class="eyebrow">Outside the digital world</div>
         <h2>Extreme ways.</h2>
       </div>
+
+      <span class="mountain-label">NO SIGNAL / NO LIMITS</span>
     </section>
 
-    <section class="section">
-      <div class="section-heading">
+    <section class="section learning" id="learning">
+      <div class="section-heading reveal">
         <div>
           <div class="section-index">03 / CURRENTLY LEARNING</div>
           <h2>Learning & development.</h2>
@@ -210,25 +255,25 @@
 
       <div class="learning-list">
 
-        <div class="learning-item">
+        <div class="learning-item reveal">
           <span class="number">01</span>
           <h3>C & low-level programming</h3>
           <span class="status">Currently inactive cuz of school</span>
         </div>
 
-        <div class="learning-item">
+        <div class="learning-item reveal">
           <span class="number">02</span>
           <h3>Linux & computer networking</h3>
           <span class="status">In progress (very good!)</span>
         </div>
 
-        <div class="learning-item">
+        <div class="learning-item reveal">
           <span class="number">03</span>
           <h3>RedBull web security</h3>
           <span class="status">Testing</span>
         </div>
 
-        <div class="learning-item">
+        <div class="learning-item reveal">
           <span class="number">04</span>
           <h3>Vulnerability research</h3>
           <span class="status">In progress</span>
@@ -237,16 +282,22 @@
       </div>
     </section>
 
-    <section class="section">
-      <div class="section-heading">
+    <section class="section terminal-section">
+      <div class="section-heading reveal">
         <div>
           <div class="section-index">04 / TERMINAL</div>
           <h2>Quick introduction.</h2>
         </div>
       </div>
 
-      <div class="terminal">
+      <div class="terminal reveal">
         <div class="terminal-header">
+          <div class="terminal-window-controls">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
           <span>peanut@pnutsec: ~</span>
           <span>bash — 80x24</span>
         </div>
@@ -263,16 +314,122 @@
 
         <div><span class="prompt">$ echo $STATUS</span></div>
         <div class="output">always learning</div>
+
+        <br>
+
+        <div><span class="prompt">$ <span class="terminal-cursor">_</span></span></div>
       </div>
     </section>
 
   </main>
 
   <footer class="footer">
-    <span>© 2027 PEANUT SECURITY</span>
-    <span>EST. 2026 // POLAND</span>
+    <div class="footer-brand">
+      <span>© 2027 PEANUT SECURITY</span>
+      <span>EST. 2026 // POLAND</span>
+    </div>
+
     <a href="https://github.com/realpnut" target="_blank" rel="noopener noreferrer">GITHUB ↗</a>
   </footer>
+
+
+  <div class="easter-egg" id="easterEgg" role="status" aria-live="polite">
+    <span class="easter-egg-label">SECRET FOUND // 001</span>
+
+    <div class="easter-egg-text">
+      maksiu shakowal strone
+    </div>
+
+    <div class="easter-egg-message">
+      i've been scared of losing things
+      maybe you can set me free
+      that's not me
+      that's not me
+    </div>
+
+    <span class="easter-egg-close">PRESS ESC TO CLOSE</span>
+  </div>
+
+  <script>
+    // SCROLL PROGRESS
+
+    const progressBar = document.querySelector(".page-progress-bar");
+
+    function updateProgress() {
+      const maxScroll =
+        document.documentElement.scrollHeight - window.innerHeight;
+
+      const progress = maxScroll > 0
+        ? (window.scrollY / maxScroll) * 100
+        : 0;
+
+      progressBar.style.width = `${Math.min(progress, 100)}%`;
+    }
+
+    window.addEventListener("scroll", updateProgress, {
+      passive: true
+    });
+
+    updateProgress();
+
+    // REVEAL ANIMATIONS
+
+    const revealElements = document.querySelectorAll(".reveal");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12
+      });
+
+      revealElements.forEach(element => {
+        observer.observe(element);
+      });
+    } else {
+      revealElements.forEach(element => {
+        element.classList.add("visible");
+      });
+    }
+
+
+    const easterEgg = document.getElementById("easterEgg");
+
+    let typedKeys = "";
+    let eggTimeout;
+
+    document.addEventListener("keydown", event => {
+      if (event.ctrlKey || event.altKey || event.metaKey) return;
+
+      if (event.key === "Escape") {
+        easterEgg.classList.remove("active");
+        return;
+      }
+
+      if (event.key.length !== 1) return;
+
+      typedKeys = (
+        typedKeys + event.key.toLowerCase()
+      ).slice(-4);
+
+      if (typedKeys === "stay") {
+        easterEgg.classList.add("active");
+
+        clearTimeout(eggTimeout);
+
+        eggTimeout = setTimeout(() => {
+          easterEgg.classList.remove("active");
+        }, 8000);
+
+        typedKeys = "";
+      }
+    });
+  </script>
 
 </body>
 </html>
