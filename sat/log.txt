@@ -1,0 +1,136 @@
+```text
+▗▄▄▖ ▗▖  ▗▖▗▖ ▗▖▗▄▄▄▖▗▄▄▖ ▗▄▖▗▄▄▄▖
+▐▌ ▐▌▐▛▚▖▐▌▐▌ ▐▌  █ ▐▌   ▐▌ ▐▌ █
+▐▛▀▘ ▐▌ ▝▜▌▐▌ ▐▌  █  ▝▀▚▖▐▛▀▜▌ █
+▐▌   ▐▌  ▐▌▝▚▄▞▘  █ ▗▄▄▞▘▐▌ ▐▌ █
+
+                 ORBITAL TELEMETRY ARCHIVE
+                    FLIGHT DATA RECORDER
+
+======================================================================
+ OBJECT IDENTIFICATION
+======================================================================
+ OBJECT ID          : 57291
+ NORAD CAT ID       : 57291
+ SPACECRAFT         : COSMOS-2486
+ MISSION TYPE       : EARTH OBSERVATION
+ FLIGHT COMPUTER    : OBC-4.8.12
+ ONBOARD SOFTWARE   : FSW 6.21.03
+ RECORDING DATE     : 2046-11-03
+ TIME STANDARD      : UTC
+ ARCHIVE FORMAT     : FDR / ASCII
+ ARCHIVE REVISION   : 3.18
+ DATA INTEGRITY     : 99.98%
+======================================================================
+
+[2046-11-03T00:00:00.000Z] [BOOT] [INFO] Flight computer initialized.
+[2046-11-03T00:00:00.214Z] [PWR ] [INFO] Primary power bus: 28.04 V.
+[2046-11-03T00:00:00.481Z] [PWR ] [INFO] Secondary bus: 12.02 V.
+[2046-11-03T00:00:00.719Z] [THER] [INFO] Internal temperature: 21.3 C.
+[2046-11-03T00:00:01.002Z] [NAV ] [INFO] Navigation subsystem initialized.
+[2046-11-03T00:00:01.334Z] [IMU ] [INFO] Inertial sensors calibrated.
+[2046-11-03T00:00:01.802Z] [COMM] [INFO] S-band transceiver online.
+[2046-11-03T00:00:02.113Z] [SYS ] [INFO] Boot sequence completed.
+[2046-11-03T00:00:02.901Z] [SYS ] [INFO] All primary subsystems operational.
+
+======================================================================
+ ORBITAL POSITION / NAVIGATION
+======================================================================
+
+[2046-11-03T00:05:00.000Z] [NAV ] [DATA] Latitude: 18.4421 N.
+[2046-11-03T00:05:00.004Z] [NAV ] [DATA] Longitude: 24.7718 E.
+[2046-11-03T00:05:00.008Z] [NAV ] [DATA] Altitude: 38,412.6 km.
+[2046-11-03T00:05:00.012Z] [NAV ] [DATA] Velocity: 3.08 km/s.
+[2046-11-03T00:05:00.016Z] [NAV ] [DATA] Orbital inclination: 63.4 deg.
+[2046-11-03T00:05:00.020Z] [NAV ] [DATA] Eccentricity: 0.721.
+[2046-11-03T00:05:00.024Z] [NAV ] [DATA] Orbital period: 11h 58m.
+[2046-11-03T00:05:00.028Z] [NAV ] [DATA] Orbit classification: HEO.
+[2046-11-03T00:05:00.032Z] [NAV ] [INFO] Navigation solution accepted.
+[2046-11-03T00:05:00.036Z] [NAV ] [INFO] Position uncertainty: 14.2 m.
+
+======================================================================
+ ENVIRONMENTAL SENSOR ARRAY
+======================================================================
+
+[2046-11-03T00:10:12.004Z] [TEMP] [DATA] External temperature: -118.6 C.
+[2046-11-03T00:10:12.008Z] [TEMP] [DATA] Internal temperature: 21.7 C.
+[2046-11-03T00:10:12.012Z] [RAD ] [DATA] Radiation level: 0.42 mSv/h.
+[2046-11-03T00:10:12.016Z] [MAG ] [DATA] Magnetic field: 31.7 uT.
+[2046-11-03T00:10:12.020Z] [SUN ] [DATA] Solar panel illumination: 87.2%.
+[2046-11-03T00:10:12.024Z] [PWR ] [DATA] Battery charge: 94.8%.
+[2046-11-03T00:10:12.028Z] [PWR ] [DATA] Solar array output: 112.4 W.
+[2046-11-03T00:10:12.032Z] [UV  ] [DATA] UV sensor reading: 0.008 W/m2.
+[2046-11-03T00:10:12.036Z] [ENV ] [INFO] Environmental sampling completed.
+
+======================================================================
+ ACOUSTIC SENSOR / AUDIO RECORDER
+======================================================================
+
+[2046-11-03T00:16:42.001Z] [AUD ] [INFO] Acoustic sensor initialized.
+[2046-11-03T00:16:42.008Z] [AUD ] [DATA] Sampling frequency: 48 kHz.
+[2046-11-03T00:16:42.012Z] [AUD ] [DATA] Recording mode: CONTINUOUS BUFFER.
+[2046-11-03T00:16:43.102Z] [AUD ] [DATA] Input level: -91.4 dBFS.
+[2046-11-03T00:16:43.119Z] [AUD ] [INFO] Background noise profile recorded.
+[2046-11-03T00:16:44.661Z] [AUD ] [DATA] Transient event detected.
+[2046-11-03T00:16:44.665Z] [AUD ] [DATA] Peak amplitude: -38.2 dBFS.
+[2046-11-03T00:16:44.669Z] [AUD ] [DATA] Event duration: 1.84 s.
+[2046-11-03T00:16:44.673Z] [AUD ] [DATA] Dominant frequency: 1.42 kHz.
+[2046-11-03T00:16:44.677Z] [AUD ] [INFO] Audio sample saved.
+[2046-11-03T00:16:44.681Z] [AUD ] [DATA] Recording ID: AUD_461103_001644.
+[2046-11-03T00:16:44.685Z] [AUD ] [INFO] Classification: UNIDENTIFIED.
+[2046-11-03T00:16:44.689Z] [AUD ] [INFO] Recording buffer released.
+
+======================================================================
+ ATTITUDE DETERMINATION / CONTROL
+======================================================================
+
+[2046-11-03T00:22:18.000Z] [ADCS] [DATA] Roll: 0.018 deg.
+[2046-11-03T00:22:18.004Z] [ADCS] [DATA] Pitch: -0.006 deg.
+[2046-11-03T00:22:18.008Z] [ADCS] [DATA] Yaw: 184.221 deg.
+[2046-11-03T00:22:18.012Z] [ADCS] [DATA] Angular velocity: 0.002 deg/s.
+[2046-11-03T00:22:18.016Z] [ADCS] [DATA] Reaction wheel speed: 1840 RPM.
+[2046-11-03T00:22:18.020Z] [ADCS] [INFO] Attitude correction completed.
+[2046-11-03T00:22:18.024Z] [ADCS] [INFO] Pointing error: 0.003 deg.
+[2046-11-03T00:22:18.028Z] [ADCS] [INFO] Control loop nominal.
+
+======================================================================
+ COMMUNICATIONS / DOWNLINK
+======================================================================
+
+[2046-11-03T00:30:00.000Z] [COMM] [INFO] Scheduled ground contact initiated.
+[2046-11-03T00:30:00.104Z] [COMM] [DATA] Downlink frequency: 2200.5 MHz.
+[2046-11-03T00:30:00.208Z] [COMM] [DATA] Signal strength: -72.4 dBm.
+[2046-11-03T00:30:00.312Z] [COMM] [DATA] Packet loss: 0.02%.
+[2046-11-03T00:30:01.000Z] [COMM] [INFO] Telemetry transfer completed.
+[2046-11-03T00:30:01.004Z] [COMM] [INFO] Ground link released.
+[2046-11-03T00:30:01.008Z] [COMM] [INFO] Next contact scheduled.
+
+======================================================================
+ SYSTEM DIAGNOSTICS
+======================================================================
+
+[2046-11-03T00:45:00.000Z] [SYS ] [DATA] CPU utilization: 18.7%.
+[2046-11-03T00:45:00.004Z] [SYS ] [DATA] Memory utilization: 34.2%.
+[2046-11-03T00:45:00.008Z] [SYS ] [DATA] Storage utilization: 61.3%.
+[2046-11-03T00:45:00.012Z] [SYS ] [DATA] Watchdog timer: ACTIVE.
+[2046-11-03T00:45:00.016Z] [SYS ] [DATA] Fault counter: 000.
+[2046-11-03T00:45:00.020Z] [SYS ] [DATA] Uptime: 00d 00h 45m.
+[2046-11-03T00:45:00.024Z] [SYS ] [INFO] Diagnostic cycle completed.
+
+======================================================================
+ END OF RECORDING
+======================================================================
+
+ SPACECRAFT STATUS : NOMINAL
+ ORBIT             : HEO
+ POWER SYSTEM      : NOMINAL
+ COMMUNICATIONS    : NOMINAL
+ SENSOR ARRAY      : OPERATIONAL
+ STORAGE           : 61.3%
+ FAULT COUNTER     : 000
+
+ ARCHIVE CLOSED
+ END OF FILE
+======================================================================
+```
+
